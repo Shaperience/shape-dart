@@ -10,7 +10,7 @@ button { touch-action: manipulation; user-select: none; -webkit-user-select: non
 button:active { transform: scale(.97); background: var(--up2); }
 button:disabled { opacity: .35; }
 :focus-visible { outline: 3px solid var(--hot); outline-offset: 2px; }
-h1 { font-size: 40px; font-weight: 800; font-stretch: 75%; line-height: 1; letter-spacing: -.01em; }
+h1 { font-size: 40px; font-weight: 800; font-stretch: 75%; line-height: 1; letter-spacing: -.01em; } h1.name { font-size: clamp(28px, 8vw, 40px); white-space: nowrap; }
 h2 { font-size: 24px; font-weight: 700; font-stretch: 85%; line-height: 1.15; }
 .plain { background: none; padding: 0 10px; color: var(--ink); } .plain:active { background: var(--up); }
 .ghost { background: var(--up2); }

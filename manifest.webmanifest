@@ -1,6 +1,6 @@
 {
-  "name": "Oche – Dart zählen",
-  "short_name": "Oche",
+  "name": "Shape Dart",
+  "short_name": "Shape Dart",
   "description": "Dart-Zähler mit Kameraerkennung, Ansagen und Checkout-Hilfe",
   "lang": "de",
   "start_url": "./index.html",
