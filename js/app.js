@@ -55,7 +55,7 @@
     const known = [...new Set(history().flatMap(m => m.players.map(p => p.name)))].filter(n => !setup.players.includes(n)).slice(0, 8);
     const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
     app.innerHTML = `<div class="page">
-      <header class="top"><h1>Oche</h1><nav><button class="plain" data-act="stats">Statistik</button><button class="plain" data-act="settings">Einstellungen</button></nav></header>
+      <header class="top"><h1 class="name">Shape Dart</h1><nav><button class="plain" data-act="stats">Statistik</button><button class="plain" data-act="settings">Einstellungen</button></nav></header>
       ${match ? `<button class="resume" data-act="resume"><b>Spiel fortsetzen</b><span>${match.cfg.start}, ${match.cfg.players.map(p => esc(p.name)).join(' gegen ')}</span></button>` : ''}
       <section><h2>Spiel</h2>
         <div class="starts" role="radiogroup">${[301, 501, 701, 1001].map(v => `<button role="radio" aria-checked="${v === setup.start}" data-act="set" data-k="start" data-v="${v}">${v}</button>`).join('')}</div>
